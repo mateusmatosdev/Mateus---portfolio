@@ -2,33 +2,26 @@ import { StaggerGrid, StaggerItem } from './MotionReveal.jsx'
 
 const EDUCATION = [
   {
-    period: 'Em andamento',
+    period: 'Out. 2026 – Fev. 2027',
+    title: 'Computação em Nuvem – AWS re/Start',
+    org: 'Escola da Nuvem',
+    description: 'Formação em Computação em Nuvem, baseada na trilha AWS re/Start, voltada para infraestrutura, operação e automação em ambientes cloud. A base adquirida me prepara para atuar em DevOps e Cloud Engineering, com ênfase em automação, confiabilidade e entrega de infraestrutura.',
+  },
+  {
+    period: '2022 – 2027',
     title: 'Bacharelado Interdisciplinar em Ciência e Tecnologia',
     org: 'Universidade Federal da Bahia (UFBA)',
+    description: 'Formação interdisciplinar em ciências exatas e tecnologia, com fundamentos de matemática, computação, sistemas e infraestrutura.',
   },
   {
     period: '2017 – 2018',
     title: 'Técnico em Redes de Computadores',
     org: 'SENAI Bahia',
+    description: 'Formação técnica em infraestrutura de redes, com prática em equipamentos Cisco, servidores Windows, Active Directory, segurança de rede, DNS e troubleshooting.',
   },
 ]
 
 const CERTIFICATIONS = [
-  {
-    title: 'Computação em Nuvem (AWS)',
-    org: 'Escola da Nuvem',
-    period: 'Em andamento',
-  },
-  {
-    title: 'Business AI Builder',
-    org: 'Oracle Next Education / Alura',
-    period: 'Em andamento',
-  },
-  {
-    title: 'Certificado Profissional de Segurança Cibernética do Google',
-    org: 'Coursera',
-    period: 'Em andamento',
-  },
   {
     title: 'Cybersecurity Essentials',
     period: 'Concluído',
@@ -60,6 +53,7 @@ export default function Education() {
             <div className="text-brand text-sm font-semibold">{e.period}</div>
             <h3 className="text-base mt-1.5 mb-1">{e.title}</h3>
             <p className="text-sm text-muted">{e.org}</p>
+            {e.description && <p className="text-sm text-muted mt-3">{e.description}</p>}
           </StaggerItem>
         ))}
       </StaggerGrid>

@@ -5,7 +5,7 @@ const SKILLS = [
   {
     icon: GitBranch,
     title: 'DevOps, CI/CD & Versionamento',
-    desc: 'Git, Jenkins, GitHub Actions e GitLab CI para controle de versão e pipelines de integração e entrega contínua.',
+    desc: 'Git, GitHub Actions e GitLab CI para controle de versão e pipelines de integração e entrega contínua.',
   },
   {
     icon: Terminal,

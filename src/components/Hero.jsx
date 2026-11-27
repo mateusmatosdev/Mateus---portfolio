@@ -15,11 +15,9 @@ export default function Hero() {
           <div className="text-muted text-xl mt-3">DevOps · Analista de Infraestrutura · CI/CD · Azure</div>
 
           <p className="mt-5 max-w-[60ch] opacity-85">
-            Profissional de TI com sólida experiência em Infraestrutura, Suporte Avançado e Redes (Cisco, Windows
-            Server, Linux e Active Directory). Atuação em DevOps, Cloud (AWS, Azure) e ambientes híbridos,
-            com foco em automação de processos, pipelines de CI/CD (GitHub Actions, GitLab CI, Jenkins) e integração
-            de fluxos via N8N, utilizando Python e Java. Experiência consolidada em segurança da informação,
-            práticas de DevSecOps e gestão eficiente de incidentes.
+            Profissional de TI com mais de 4 anos de experiência em infraestrutura, suporte e redes. Trabalho com
+            Windows Server, Active Directory, Microsoft Azure, AWS, automação, Git e pipelines de CI/CD, unindo
+            práticas de DevOps e segurança da informação para entregar operações mais estáveis e eficientes.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">

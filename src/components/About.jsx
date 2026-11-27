@@ -25,13 +25,10 @@ export default function About() {
         </div>
         <div className="space-y-4 opacity-85 lg:self-center">
           <p>
-            Minha trajetória em TI começou na base da Infraestrutura, Suporte Avançado e Redes, acumulando sólida
-            experiência prática com ferramentas e ambientes corporativos como Cisco, Windows Server, Linux e Active
-            Directory. Movido pela busca por eficiência e escalabilidade, migrei minha atuação para a cultura DevOps e
-            Cloud Computing (AWS e Azure). Nessa transição, tive contato com automação de processos, construção de
-            pipelines de CI/CD (GitHub Actions, GitLab CI, Jenkins) e orquestração de fluxos via N8N. Hoje, uno minha
-            vivência em infraestrutura tradicional às melhores práticas de DevSecOps, segurança da informação e gestão
-            de incidentes, garantindo ambientes ágeis, automatizados e altamente seguros.
+            Minha trajetória em TI começou em infraestrutura, redes e suporte avançado. Hoje atuo com ambientes
+            corporativos híbridos, Microsoft Azure, AWS, Active Directory e Windows Server, além de automação com
+            Python e Java e pipelines de CI/CD. Uno essa base a práticas de DevOps e DevSecOps para tornar a operação
+            mais segura, estável e eficiente.
           </p>
         </div>
       </div>
