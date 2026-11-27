@@ -11,32 +11,35 @@ const EDUCATION = [
     period: '2022 – 2027',
     title: 'Bacharelado Interdisciplinar em Ciência e Tecnologia',
     org: 'Universidade Federal da Bahia (UFBA)',
-    description: 'Formação interdisciplinar em ciências exatas e tecnologia, com fundamentos de matemática, computação, sistemas e infraestrutura.',
+    description: 'Formação interdisciplinar em ciências exatas e tecnologia, com base em matemática aplicada, lógica computacional, algoritmos e programação. Abrange também sistemas, redes e infraestrutura, fortalecendo o pensamento analítico e a capacidade de resolver problemas técnicos em diferentes contextos.',
   },
   {
     period: '2017 – 2018',
     title: 'Técnico em Redes de Computadores',
     org: 'SENAI Bahia',
-    description: 'Formação técnica em infraestrutura de redes, com prática em equipamentos Cisco, servidores Windows, Active Directory, segurança de rede, DNS e troubleshooting.',
+    description: 'Formação técnica em infraestrutura de redes, com foco em projetar, configurar e administrar ambientes LAN/WAN com segurança. Inclui prática com roteadores e switches Cisco, Windows Server, Active Directory, DNS, proteção de redes e diagnóstico de problemas técnicos.',
   },
 ]
 
 const CERTIFICATIONS = [
   {
     title: 'Cybersecurity Essentials',
+    org: 'Cisco',
     period: 'Concluído',
   },
   {
     title: 'Santander Tech+ — Back-End',
+    org: 'Ada',
     period: 'Concluído',
   },
   {
     title: 'One AI For Tech',
+    org: 'Alura',
     period: 'Concluído',
   },
   {
     title: 'Capacitação em Redes 5G',
-    org: 'Huawei / UFBA',
+    org: 'UFBA - Universidade Federal da Bahia',
     period: 'Concluído',
   },
 ]

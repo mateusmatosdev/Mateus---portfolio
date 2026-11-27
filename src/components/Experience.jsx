@@ -5,7 +5,7 @@ const JOBS = [
     role: 'Analista de Serviços de Infraestrutura II',
     company: 'DXC Technology',
     period: 'Junho de 2024 – Agosto de 2026 · 2 anos e 3 meses',
-    location: 'Salvador, BA',
+    location: 'Remoto',
     responsibilities: [
       'Sustentação de infraestrutura híbrida em Windows Server e Microsoft Azure.',
       'Gestão de Active Directory, Office 365, usuários, permissões e políticas de segurança.',
